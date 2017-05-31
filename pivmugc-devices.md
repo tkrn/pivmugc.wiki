@@ -1,7 +1,7 @@
 Post a photo of your VMUG checkin station here! 
 
 ## Cleveland, Ohio VMUG
-![http://imgur.com/KrjHcZI](http://i.imgur.com/KrjHcZI.jpg)
+![http://i.imgur.com/KrjHcZI.jpg](http://imgur.com/KrjHcZI)
 ![](http://i.imgur.com/2bafui8.jpg)
 
 ## North Central, Wisconsin VMUG
