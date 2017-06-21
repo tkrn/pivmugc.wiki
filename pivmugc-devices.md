@@ -10,12 +10,12 @@ Post a photo of your VMUG checkin station here!
 ## Buffalo, New York VMUG
 ![](http://i.imgur.com/sKRSdPul.jpg)
 
-## Buffalo, New York VMUG
-![](http://i.imgur.com/sKRSdPul.jpg)
-
 ## Maryland VMUG
 ![](http://i.imgur.com/dVErPz4l.jpg)
 ![](http://i.imgur.com/ITV3o8Cl.jpg)
 ![](http://i.imgur.com/A0fb19hl.jpg)
 ![](http://i.imgur.com/A0fb19hl.jpg)
 ![](http://i.imgur.com/C3WIvryl.jpg)
+
+## New Jersey VMUG
+![](http://i.imgur.com/H9woG7zl.jpg)
